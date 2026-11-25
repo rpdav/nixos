@@ -104,11 +104,14 @@
       };
     };
 
+    # Clevis config
+    boot.loader.systemd-boot.editor = false;
+    boot.initrd.systemd.emergencyAccess = false;
+
     # Networking
     networking.hostName = "fw13";
     networking.networkmanager = {
       enable = true;
-      #wifi.backend = "iwd";
     };
 
     # Host-specific hardware config

@@ -11,10 +11,6 @@
     #imports = [inputs.noctalia-greeter.nixosModules.default];
     # Auto-login with display manager
     services.displayManager = {
-      #autoLogin.user = config.systemOpts.primaryUser;
-      #gdm = {
-      #  enable = true;
-      #};
       noctalia-greeter = {
         enable = true;
         passwordlessSyncUsers = [config.systemOpts.primaryUser];
