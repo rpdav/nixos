@@ -21,13 +21,6 @@
     systemd.tmpfiles.rules = lib.mkIf config.virtualisation.libvirtd.enable [
       "r /var/lib/libvirt/secrets/secrets-encryption-key"
     ];
-
-    # 31-Aug-26: after flake update, esphome.service fails to start.
-    # It says dashboard has been removed from the esphome binary and
-    # has been replaced by esphome-device-builder. EDB is in nixpkgs
-    # but is not in the service config. No github issue yet.
-    # from serviceModules.home-assistant
-    services.esphome.package = pkgs-stable.esphome;
   };
   flake.homeModules.core = {pkgs-stable, ...}: {
     # 23-Nov-26: wayprompt package removed from upstream but not yet removed from stylix.
