@@ -108,7 +108,7 @@
       # --- DisplayLink Manager ---
       systemd.services.dlm = {
         description = "DisplayLink Manager";
-        wantedBy = ["multi-user.target"];
+        #wantedBy = ["multi-user.target"];
         after = ["systemd-modules-load.service" "systemd-udevd.service"];
         serviceConfig = {
           ExecStart = lib.getExe' displaylink "DisplayLinkManager";
