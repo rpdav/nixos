@@ -27,6 +27,7 @@
       self.nixosModules.backup
       self.nixosModules.wifi
       self.nixosModules.yubikey
+      self.nixosModules.ups
 
       #users
       self.nixosModules.user-ryan

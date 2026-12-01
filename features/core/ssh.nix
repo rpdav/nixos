@@ -42,6 +42,9 @@
       Host retropi
         User ryan
 
+      host opnsense
+        User root
+
       Host gitea.dfrp.xyz
         User git
         Port 2223

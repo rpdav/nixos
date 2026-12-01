@@ -32,6 +32,7 @@
       self.nixosModules.sshUnlock
       self.nixosModules.virtualization
       self.nixosModules.yubikey
+      self.nixosModules.ups
 
       # users
       self.nixosModules.user-ryan
