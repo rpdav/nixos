@@ -31,12 +31,52 @@
     <topology sockets='1' cores='6' threads='2'/>
     <cache mode='passthrough'/>
   </cpu>
+  <sysinfo type='smbios'>
+    <system>
+      <entry name='manufacturer'>Micro-Star International Co., Ltd.</entry>
+      <entry name='product'>MS-7C56</entry>
+      <entry name='version'>4.0</entry>
+      <entry name='serial'>To be filled by O.E.M.</entry>
+      <entry name='uuid'>24878559-c68a-3910-a0b0-345a600288bb</entry>
+      <entry name='sku'>To be filled by O.E.M.</entry>
+      <entry name='family'>To be filled by O.E.M.</entry>
+    </system>
+    <baseBoard>
+      <entry name='manufacturer'>Micro-Star International Co., Ltd.</entry>
+      <entry name='product'>MPG B550 GAMING PLUS (MS-7C56)</entry>
+      <entry name='version'>4.0</entry>
+      <entry name='serial'>07C5640_P30E952023</entry>
+      <entry name='asset'>To be filled by O.E.M.</entry>
+      <entry name='location'>To be filled by O.E.M.</entry>
+    </baseBoard>
+    <chassis>
+      <entry name='manufacturer'>Micro-Star International Co., Ltd.</entry>
+      <entry name='version'>4.0</entry>
+      <entry name='serial'>To be filled by O.E.M.</entry>
+      <entry name='asset'>To be filled by O.E.M.</entry>
+      <entry name='sku'>To be filled by O.E.M.</entry>
+    </chassis>
+    <processor>
+      <entry name='socket_destination'>AM4</entry>
+      <entry name='type'>Central Processor</entry>
+      <entry name='family'>Zen</entry>
+      <entry name='manufacturer'>Advanced Micro Devices, Inc.</entry>
+      <entry name='signature'>Family 25, Model 33, Stepping 2</entry>
+      <entry name='version'>AMD Ryzen 7 5700X3D 8-Core Processor</entry>
+      <entry name='external_clock'>100 MHz</entry>
+      <entry name='max_speed'>3400 MHz</entry>
+      <entry name='status'>Populated, Enabled</entry>
+      <entry name='serial_number'>Unknown</entry>
+      <entry name='part_number'>Unknown</entry>
+    </processor>
+  </sysinfo>
   <os firmware="efi">
     <type arch="x86_64" machine="pc-q35-10.1">hvm</type>
     <firmware>
       <feature enabled="no" name="enrolled-keys"/>
       <feature enabled="yes" name="secure-boot"/>
     </firmware>
+    <smbios mode='sysinfo'/>
     <loader readonly="yes" secure="yes" type="pflash" format="raw">/run/libvirt/nix-ovmf/edk2-x86_64-secure-code.fd</loader>
     <nvram template="/run/libvirt/nix-ovmf/edk2-i386-vars.fd" templateFormat="raw" format="raw">/var/lib/libvirt/qemu/nvram/win10_VARS.fd</nvram>
   </os>

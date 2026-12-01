@@ -10,7 +10,7 @@
   }: {
     # Auto-login with display manager
     services.displayManager = {
-      autoLogin.user = config.systemOpts.primaryUser;
+      #autoLogin.user = config.systemOpts.primaryUser;
       gdm = {
         enable = true;
       };
