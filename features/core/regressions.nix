@@ -23,10 +23,6 @@
     ];
   };
   flake.homeModules.core = {pkgs-stable, ...}: {
-    # 23-Nov-26: wayprompt package removed from upstream but not yet removed from stylix.
-    # https://github.com/nix-community/stylix/issues/2556
-    stylix.targets.wayprompt.enable = false;
-
     # 25-Nov-26: unstable joplin-desktop can't copy/paste
     # No issues found on source or nixpkgs githubs
     programs.joplin-desktop.package = pkgs-stable.joplin-desktop;
