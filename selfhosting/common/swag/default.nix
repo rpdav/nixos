@@ -10,7 +10,7 @@
     # Secrets
     sops.secrets."selfhosting/swag/cloudflareToken" = {
       owner = config.users.users.${config.serviceOpts.dockerUser}.name;
-      sopsFile = "${inputs.nix-secrets.outPath}/common.yaml";
+      sopsFile = "${inputs.nix-secrets}/sops/common.yaml";
       restartUnits = ["docker-swag.service"];
     };
     # create proxynet network

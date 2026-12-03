@@ -3,7 +3,7 @@
     inherit (inputs.nix-secrets.selfhosting) domain;
   in {
     sops.secrets."admin/email/password" = {
-      sopsFile = "${inputs.nix-secrets.outPath}/common.yaml";
+      sopsFile = "${inputs.nix-secrets}/sops/common.yaml";
       mode = "0444"; # allow users to send mail with this account
     };
 

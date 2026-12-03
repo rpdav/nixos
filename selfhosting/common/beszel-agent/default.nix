@@ -1,7 +1,7 @@
 {inputs, ...}: {
   flake.serviceModules.beszelAgent = {config, ...}: {
     sops.secrets."selfhosting/beszel-agent/token" = {
-      sopsFile = "${inputs.nix-secrets.outPath}/common.yaml";
+      sopsFile = "${inputs.nix-secrets}/sops/common.yaml";
       owner = "beszel-agent";
     };
     services.beszel.agent = {
