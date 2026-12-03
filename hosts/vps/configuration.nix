@@ -114,7 +114,7 @@
     ];
 
     # VPS monitoring
-    sops.secrets."linode/longviewAPIKey".sopsFile = "${inputs.nix-secrets.outPath}/vps.yaml";
+    sops.secrets."linode/longviewAPIKey".sopsFile = "${inputs.nix-secrets}/sops/vps.yaml";
     services.longview = {
       enable = true;
       apiKeyFile = config.sops.secrets."linode/longviewAPIKey".path;

@@ -1,6 +1,6 @@
 {inputs, ...}: {
   flake.nixosModules.ups = {config, ...}: {
-    sops.secrets.ups-passwd.sopsFile = "${inputs.nix-secrets}/common.yaml";
+    sops.secrets.ups-passwd.sopsFile = "${inputs.nix-secrets}/sops/common.yaml";
     power.ups = let
       upsName = "${config.networking.hostName}-UPS";
     in {

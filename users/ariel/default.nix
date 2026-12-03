@@ -27,7 +27,7 @@
     users.mutableUsers = false;
     sops.secrets."passwordHash${User}" = {
       neededForUsers = true;
-      sopsFile = "${inputs.nix-secrets.outPath}/${user}.yaml";
+      sopsFile = "${inputs.nix-secrets}/sops/${user}.yaml";
     };
 
     # user definition

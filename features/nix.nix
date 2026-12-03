@@ -136,7 +136,7 @@ in {
                 failed+=("$h")
             fi
         done
-        
+              
         if [ "''${#failed[@]}" -gt 0 ]; then
             echo "========================================" >&2
             echo "Deployment failed for: ''${failed[*]}" >&2
@@ -147,7 +147,7 @@ in {
       '';
     in {
       # Decrypt and set up github PAT for use by nix
-      sops.secrets."github/PAT".sopsFile = "${inputs.nix-secrets.outPath}/common.yaml";
+      sops.secrets."github/PAT".sopsFile = "${inputs.nix-secrets}/sops/common.yaml";
       sops.templates.githubPAT = {
         content = ''
           access-tokens = github.com=${config.sops.placeholder."github/PAT"}
@@ -175,7 +175,7 @@ in {
       };
 
       # Binary cache
-      sops.secrets."attic/token".sopsFile = "${inputs.nix-secrets.outPath}/common.yaml";
+      sops.secrets."attic/token".sopsFile = "${inputs.nix-secrets}/sops/common.yaml";
       sops.templates."attic-netrc" = {
         # owner defaults to root, which matches what the nix daemon needs
         content = ''

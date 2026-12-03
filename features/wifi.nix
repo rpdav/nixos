@@ -5,7 +5,7 @@
     # /etc/NetworkManager/system-connections
 
     sops.secrets.wifi_env = {
-      sopsFile = "${inputs.nix-secrets.outPath}/common.yaml";
+      sopsFile = "${inputs.nix-secrets}/sops/common.yaml";
       restartUnits = ["network-online.target"];
     };
 

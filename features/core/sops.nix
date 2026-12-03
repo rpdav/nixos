@@ -13,7 +13,7 @@
     environment.systemPackages = [pkgs.sops];
 
     sops = {
-      defaultSopsFile = "${inputs.nix-secrets.outPath}/${config.networking.hostName}.yaml";
+      defaultSopsFile = "${inputs.nix-secrets}/sops/${config.networking.hostName}.yaml";
       defaultSopsFormat = "yaml";
       age = {
         # Automatically import ssh keys as age keys
@@ -41,7 +41,7 @@
     };
 
     sops = {
-      defaultSopsFile = "${inputs.nix-secrets.outPath}/${config.home.username}.yaml";
+      defaultSopsFile = "${inputs.nix-secrets}/sops/${config.home.username}.yaml";
       defaultSopsFormat = "yaml";
       age.keyFile = "${persistVol}${config.home.homeDirectory}/.config/sops/age/keys.txt";
     };

@@ -12,7 +12,7 @@
       ];
     };
     sops.secrets."tailscale/authkey" = {
-      sopsFile = "${inputs.nix-secrets.outPath}/common.yaml";
+      sopsFile = "${inputs.nix-secrets}/sops/common.yaml";
       restartUnits = ["tailscaled-autoconnect.service"];
     };
 
