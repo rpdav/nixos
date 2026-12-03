@@ -4,7 +4,7 @@
   inputs = {
     # ── Core Nixpkgs ────────────────────────────────────────
     nixpkgs.url = "nixpkgs/nixos-unstable";
-    nixpkgs-stable.url = "nixpkgs/nixos-26.05";
+    nixpkgs-stable.url = "nixpkgs/nixos-26.11";
 
     # ── Home‑manager ────────────────────────────────────────
     home-manager = {
