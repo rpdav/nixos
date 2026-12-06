@@ -81,6 +81,10 @@
       url = "github:noctalia-dev/noctalia/cachix";
       # separate cache server - no follow nixpkgs
     };
+    luciole = {
+      url = "github:noctalia-dev/luciole";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     hyprland = {
       url = "github:hyprwm/Hyprland";
       # separate cache server - no follow nixpkgs
@@ -88,7 +92,6 @@
 
     # ── Personal / secret repos ─────────────────────────────────
     nix-secrets = {
-      #url = "github:rpdav/nix-secrets";
       url = "git+ssh://git@github.com/rpdav/nix-secrets";
     };
   };

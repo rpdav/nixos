@@ -8,14 +8,36 @@
     config,
     ...
   }: {
+    #imports = [inputs.noctalia-greeter.nixosModules.default];
     # Auto-login with display manager
     services.displayManager = {
-      autoLogin.user = config.systemOpts.primaryUser;
-      gdm = {
+      #autoLogin.user = config.systemOpts.primaryUser;
+      #gdm = {
+      #  enable = true;
+      #};
+      noctalia-greeter = {
         enable = true;
+        passwordlessSyncUsers = [config.systemOpts.primaryUser];
+        settings = {
+          session.default = "niri";
+          cursor.size = config.stylix.cursor.size;
+          keyboard.layout = "us";
+        };
+        cursorTheme = {
+          package = config.stylix.cursor.package;
+          name = config.stylix.cursor.name;
+        };
       };
-      defaultSession = "niri";
     };
+
+    environment.persistence.${config.systemOpts.persistVol}.directories = [
+      {
+        directory = "/var/lib/noctalia-greeter";
+        user = "greeter";
+        group = "greeter";
+        mode = "0755";
+      }
+    ];
 
     # Misc tweaks
     boot.loader.timeout = 0;
@@ -25,7 +47,6 @@
 
     environment.systemPackages = with pkgs; [
       xwayland-satellite
-      nautilus
       file-roller
       gnome-calculator
       cheese
@@ -44,12 +65,14 @@
     config,
     ...
   }: let
+    luciole = inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default;
   in {
     imports = [
       inputs.niri-flake.homeModules.config
       inputs.niri-flake.homeModules.stylix
       self.homeModules.noctalia
     ];
+    home.packages = [luciole];
 
     programs.niri = {
       package = pkgs.niri; # Don't use package from niri-flake
@@ -272,8 +295,8 @@
             hotkey-overlay.title = "Open a Browser: firefox";
           };
           "Mod+E" = {
-            action.spawn = ["${pkgs.nautilus}/bin/nautilus"];
-            hotkey-overlay.title = "Open a File Explorer: nautilus";
+            action.spawn = ["${luciole}/bin/luciole"];
+            hotkey-overlay.title = "Open a File Explorer: luciole";
           };
           "Mod+Y" = {
             action.spawn-sh = ["${pkgs.kitty}/bin/kitty -o \"confirm_os_window_close=0\" -T \"yazi\" ${pkgs.yazi}/bin/yazi"];

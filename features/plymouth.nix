@@ -1,4 +1,4 @@
- {
+{
   flake.nixosModules.plymouth = {
     lib,
     pkgs,
@@ -8,13 +8,13 @@
       # enable plymouth
       plymouth = {
         enable = true;
-        theme = lib.mkForce "seal"; # mkForce to override stylix
-        themePackages = with pkgs; [
-          # By default we would install all themes
-          (adi1090x-plymouth-themes.override {
-            selected_themes = ["seal"];
-          })
-        ];
+        theme = lib.mkForce "bgrt"; # mkForce to override stylix
+        #themePackages = with pkgs; [
+        #  # By default we would install all themes
+        #  (adi1090x-plymouth-themes.override {
+        #    selected_themes = ["seal"];
+        #  })
+        #];
       };
 
       # quiet boot. Works best with gdm for smooth transition.
