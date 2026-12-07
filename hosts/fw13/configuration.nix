@@ -105,7 +105,7 @@
     };
 
     ### Clevis config
-    # security hardening`
+    # security hardening
     boot.loader.systemd-boot.editor = false;
     boot.initrd.systemd.emergencyAccess = false;
 
@@ -136,12 +136,11 @@
         };
       };
     };
-    # Later, once the JWE exists:
-    # boot.initrd.clevis = {
-    #   enable = true;
-    #   useTang = true;
-    #   devices."<luks-name>".secretFile = "${inputs.nix-secrets}/fw13-root.jwe";
-    # };
+    boot.initrd.clevis = {
+      enable = true;
+      useTang = true;
+      devices.crypt.secretFile = "${inputs.nix-secrets}/fw13-root.jwe";
+    };
 
     # Networking
     networking.hostName = "fw13";

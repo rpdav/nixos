@@ -90,7 +90,12 @@
       enable = true;
       # unstable tang has failing gtksourceview dep as of 21-Nov-26
       package = pkgs-stable.tang;
-      ipAddressAllow = ["10.10.1.0/24" "127.0.0.1/32" "::1/128"];
+      ipAddressAllow = [
+        "10.10.1.0/24" # LAN for nas unlock
+        "10.10.50.0/24" # Guest for fw13 unlock
+        "127.0.0.1/32"
+        "::1/128"
+      ];
     };
     networking.firewall.allowedTCPPorts = [7654];
 
