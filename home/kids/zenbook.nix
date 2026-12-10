@@ -1,0 +1,33 @@
+{self, ...}: {
+  flake.homeModules."kids@zenbook" = {
+    ## This file contains all home-manager config unique to user kids on host zenbook
+    imports = with self.homeModules; [
+      # core config
+      core
+
+      # optional config
+      #backup
+      firefox
+      chromium
+      nextcloud
+      defaultApps
+      kitty
+      webApps
+      cinnamon
+    ];
+
+    userOpts = {
+      impermanent = false;
+    };
+
+    backupOpts = {
+      patterns = [
+        "- **/.Trash*" #automatically made by gui deletions
+        "- /persist/home/ariel/Downloads/" #big files
+        "- /persist/home/ariel/Nextcloud" #already on server
+        "+ /persist/home/ariel" #back up everything else
+      ];
+      repo = "ssh://borg@borg:2222/backup";
+    };
+  };
+}

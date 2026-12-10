@@ -10,7 +10,6 @@
   flake.nixosModules.user-ryan = {
     config,
     lib,
-    pkgs,
     ...
   }: let
     user = "ryan";

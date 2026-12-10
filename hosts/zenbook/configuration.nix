@@ -3,18 +3,18 @@
   inputs,
   ...
 }: {
-  #flake.nixosConfigurations.vivobook = inputs.nixpkgs.lib.nixosSystem {
-  #  modules = [self.nixosModules.system-vivobook];
-  #};
-  flake.nixosModules.system-vivobook = {
+  flake.nixosConfigurations.zenbook = inputs.nixpkgs.lib.nixosSystem {
+    modules = [self.nixosModules.system-zenbook];
+  };
+  flake.nixosModules.system-zenbook = {
     lib,
     pkgs,
     config,
     ...
   }:
-  ## This file contains host-specific NixOS configuration for host vivobook
-  ## CPU: AMD Ryzen 5 3500U 4-core
-  ## GPU: AMD Radeon 760M Vega Mobile Graphics
+  ## This file contains host-specific NixOS configuration for host zenbook
+  ## CPU: AMD Ryzen 5 4500U 6-core
+  ## GPU: NVidea MX350
   ## RAM: 8 GB
   let
     inherit (config.systemOpts) persistVol impermanent;
@@ -24,20 +24,21 @@
       self.nixosModules.core
 
       # optional config
-      self.nixosModules.backup
+      #self.nixosModules.backup
       self.nixosModules.cinnamon
+      self.nixosModules.wifi
 
       # disk config
       self.diskoConfigurations.luks-lvm-imp
 
       #users
       self.nixosModules.user-ryan
-      self.nixosModules.user-ariel
+      self.nixosModules.user-kids
     ];
 
     # Variable overrides
     systemOpts = {
-      primaryUser = "ariel"; #primary user (not necessarily only user)
+      primaryUser = "kids"; #primary user (not necessarily only user)
       diskDevice = "nvme0n1";
       swapSize = "8G";
       impermanent = true;
@@ -65,7 +66,7 @@
     };
 
     # Networking
-    networking.hostName = "vivobook";
+    networking.hostName = "zenbook";
     networking.networkmanager.enable = true;
 
     # Host-specific hardware config
@@ -100,8 +101,8 @@
           mode = "0700";
         }
         {
-          directory = "/home/ariel";
-          user = "ariel";
+          directory = "/home/kids";
+          user = "kids";
           mode = "0700";
         }
       ];

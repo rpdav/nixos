@@ -899,11 +899,11 @@
     },
     "nix-secrets": {
       "locked": {
-        "lastModified": 1796664457,
-        "narHash": "sha256-Pj5muKMmDnHD1x5/+aBV8ADnnaJckMMSgg6wq02B/U4=",
+        "lastModified": 1796939258,
+        "narHash": "sha256-khNlCKwE40DkMGRwmawg12TIf98cuSr2Dq8di8U25ws=",
         "ref": "refs/heads/main",
-        "rev": "5577606c1e64722512760f2088f65a0a3ba105ec",
-        "revCount": 150,
+        "rev": "309674cf1984e52bd538c5f7860f00900f2f0b52",
+        "revCount": 151,
         "type": "git",
         "url": "ssh://git@github.com/rpdav/nix-secrets"
       },

@@ -9,28 +9,28 @@ set positional-arguments
 ############################################################################
 
 switch:
-  sudo nixos-rebuild switch --flake .
+    sudo nixos-rebuild switch --flake .
 
 dry:
-  sudo nixos-rebuild dry-build --flake . 
+    sudo nixos-rebuild dry-build --flake . 
 
 debug:
-  sudo nixos-rebuild switch --flake . --show-trace --verbose
+    sudo nixos-rebuild switch --flake . --show-trace --verbose
 
 up:
-  nix flake update
+    nix flake update
 
 # Update specific input
 upp input:
-  nix flake update {{input}}
+    nix flake update {{ input }}
 
 clean:
-  # remove all generations older than 14 days
-  sudo nix profile wipe-history --profile /nix/var/nix/profiles/system  --older-than 14d
+    # remove all generations older than 14 days
+    sudo nix profile wipe-history --profile /nix/var/nix/profiles/system  --older-than 14d
 
 gc:
-  # garbage collect all unused nix store entries
-  sudo nix-collect-garbage --delete-older-than 14d
+    # garbage collect all unused nix store entries
+    sudo nix-collect-garbage --delete-older-than 14d
 
 ############################################################################
 #
@@ -40,11 +40,11 @@ gc:
 
 [no-cd]
 anywhere-test host:
-  nix run github:nix-community/nixos-anywhere -- --flake .#{{host}} --vm-test
+    nix run github:nix-community/nixos-anywhere -- --flake .#{{ host }} --vm-test
 
 [no-cd]
 anywhere host ip:
-  nix run github:nix-community/nixos-anywhere -- --flake .#{{host}} --extra-files ~/hosts/{{host}}/files --generate-hardware-config nixos-generate-config ./system/hosts/{{host}}/hardware-configuration.nix root@{{ip}}
+    nix run github:nix-community/nixos-anywhere -- --flake .#{{ host }} --extra-files ~/hosts/{{ host }}/files root@{{ ip }}
 
 ############################################################################
 #
@@ -54,9 +54,9 @@ anywhere host ip:
 
 [no-cd]
 compose output='docker-compose.nix':
-  # Use current directory to name service
-  # Use parent directory to identify sops file
-  compose2nix -write_nix_setup=false -runtime docker -project=$(echo ${PWD##*/}) --sops_file ~/nix-secrets/$(basename "$(dirname "$PWD")").yaml -output={{output}}
+    # Use current directory to name service
+    # Use parent directory to identify sops file
+    compose2nix -write_nix_setup=false -runtime docker -project=$(echo ${PWD##*/}) --sops_file ~/nix-secrets/$(basename "$(dirname "$PWD")").yaml -output={{ output }}
 
 ############################################################################
 #
@@ -65,10 +65,10 @@ compose output='docker-compose.nix':
 ############################################################################
 
 shell program:
-  nix shell nixpkgs#{{program}}
+    nix shell nixpkgs#{{ program }}
 
 run program:
-  nix run nixpkgs#{{program}}
+    nix run nixpkgs#{{ program }}
 
 search package:
-  nix search nixpkgs {{package}}
+    nix search nixpkgs {{ package }}
