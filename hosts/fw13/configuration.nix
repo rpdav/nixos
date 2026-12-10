@@ -98,7 +98,7 @@
           enable = false; # replaced by lanzaboote
           # more readable boot menu on hidpi display
           consoleMode = "5";
-          configurationLimit = 30;
+          configurationLimit = 10;
         };
         efi.canTouchEfiVariables = true;
       };
