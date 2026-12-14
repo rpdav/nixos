@@ -15,6 +15,7 @@
         enable = true;
         passwordlessSyncUsers = [config.systemOpts.primaryUser];
         settings = {
+          auth.allow_empty_password = true;
           session.default = "niri";
           cursor.size = config.stylix.cursor.size;
           keyboard.layout = "us";
