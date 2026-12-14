@@ -8,7 +8,7 @@
     config,
     ...
   }: let
-    inherit (self.deploy.nodes) nas vps retropi;
+    inherit (self.deploy.nodes) nas vps retropi zenbook;
   in {
     ## This file contains NixOS configuration common to all hosts
 
@@ -32,6 +32,7 @@
       ${nas.hostname} = ["nas" "borg"];
       ${retropi.hostname} = ["retropi"];
       ${vps.hostname} = ["vps"];
+      ${zenbook.hostname} = ["zenbook"];
 
       # networking infrastructure
       "10.10.1.1" = ["opnsense"];
