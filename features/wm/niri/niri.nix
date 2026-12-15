@@ -136,7 +136,11 @@
             background-effect.blur = false;
           }
         ];
-        window-rules = [
+        window-rules = let
+          maxedApps = ["ticktick" "steam" "appimagekit-joplin"];
+          maxEdgesApps = ["firefox"];
+          fullscreenApps = ["StardewModdingAPI" "deponia_tcj"];
+        in [
           {
             # Round all corners
             geometry-corner-radius = {
@@ -153,32 +157,26 @@
             background-effect.blur = true;
           }
           {
+            # Maximized apps
+            matches = map (name: {app-id = name;}) maxedApps;
+            open-maximized = true;
+          }
+          {
+            # Maximized-to-edges apps
+            matches = map (name: {app-id = name;}) maxEdgesApps;
+            open-maximized-to-edges = true;
+          }
+          {
+            # Fullscreen apps
+            matches = map (name: {app-id = name;}) fullscreenApps;
+            open-fullscreen = true;
+          }
+          {
             # Open screen mirroring maximized on primary display
             matches = [{app-id = "at.yrlf.wl_mirror";}];
             open-maximized-to-edges = true;
             open-on-output = "eDP-1";
           }
-          {
-            # Open firefox maximized
-            matches = [{app-id = "joplin-app-desktop";}];
-            open-maximized = true;
-          }
-          {
-            # Open ticktick maximized
-            matches = [{app-id = "ticktick";}];
-            open-maximized = true;
-          }
-          {
-            # Open firefox fullscreen
-            matches = [{app-id = "firefox";}];
-            open-maximized-to-edges = true;
-          }
-          {
-            # Open Stardew Valley fullscreen maximized
-            matches = [{app-id = "StardewModdingAPI";}];
-            open-fullscreen = true;
-          }
-
           {
             # Float Steam popups
             matches = [{app-id = "steam";}];
@@ -235,30 +233,6 @@
               x = 0;
               y = 100;
               relative-to = "top";
-            };
-          }
-          {
-            # Float blueman applet
-            matches = [{app-id = ".blueman-manager-wrapped";}];
-            open-floating = true;
-            default-column-width.proportion = 1. / 3.;
-            default-window-height.proportion = 0.5;
-            default-floating-position = {
-              x = 10;
-              y = 10;
-              relative-to = "top-right";
-            };
-          }
-          {
-            # Float volume control
-            matches = [{app-id = "org.pulseaudio.pavucontrol";}];
-            open-floating = true;
-            default-column-width.proportion = 1. / 3.;
-            default-window-height.proportion = 0.5;
-            default-floating-position = {
-              x = 200;
-              y = 10;
-              relative-to = "top-right";
             };
           }
         ];
