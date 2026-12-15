@@ -58,7 +58,7 @@ in {
 
         # Make nixos-rebuild's ssh/nix-copy calls reuse the masters opened by ssh_auth.
         # The ControlPath must match your ssh config.
-        export NIX_SSHOPTS="-o ControlMaster=auto -o ControlPath=$HOME/.ssh/cm-%C -o ControlPersist=30m"
+        export NIX_SSHOPTS="-o ControlMaster=auto -o ControlPath=$HOME/.ssh/cm-%C -o ControlPersist=60m"
 
         ssh_auth() {
             local host="$1"
@@ -136,7 +136,7 @@ in {
                 failed+=("$h")
             fi
         done
-              
+        
         if [ "''${#failed[@]}" -gt 0 ]; then
             echo "========================================" >&2
             echo "Deployment failed for: ''${failed[*]}" >&2
