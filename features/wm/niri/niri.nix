@@ -137,7 +137,7 @@
           }
         ];
         window-rules = let
-          maxedApps = ["ticktick" "steam" "appimagekit-joplin"];
+          maxedApps = ["ticktick" "steam" "joplin-app-desktop"];
           maxEdgesApps = ["firefox"];
           fullscreenApps = ["StardewModdingAPI" "deponia_tcj"];
         in [

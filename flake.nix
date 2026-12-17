@@ -5,6 +5,7 @@
     # ── Core Nixpkgs ────────────────────────────────────────
     nixpkgs.url = "nixpkgs/nixos-unstable";
     nixpkgs-stable.url = "nixpkgs/nixos-26.11";
+    nixpkgs-joplin.url = "nixpkgs/nixos-25.11";
 
     # ── Home‑manager ────────────────────────────────────────
     home-manager = {

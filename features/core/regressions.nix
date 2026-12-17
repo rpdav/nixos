@@ -1,11 +1,10 @@
-{
+{inputs, ...}: {
   # This file contains short-term fixes for upstream bugs that haven't been patched.
   # Best practice is to use mkIf to make sure the overrides only apply to systems that need it.
   # Check this periodically after updating lock file to see if patches are still needed.
   flake.nixosModules.core = {
     config,
     lib,
-    pkgs-stable,
     ...
   }: let
   in {
@@ -22,9 +21,9 @@
       "r /var/lib/libvirt/secrets/secrets-encryption-key"
     ];
   };
-  flake.homeModules.core = {pkgs-stable, ...}: {
-    # 25-Nov-26: unstable joplin-desktop can't copy/paste
-    # No issues found on source or nixpkgs githubs
-    programs.joplin-desktop.package = pkgs-stable.joplin-desktop;
+  flake.homeModules.core = {pkgs, ...}: {
+    # 25-Nov-26: unstable joplin-desktop can't copy/paste; joplin doesn't support electron 44
+    # https://github.com/NixOS/nixpkgs/issues/597420
+    programs.joplin-desktop.package = inputs.nixpkgs-joplin.legacyPackages.${pkgs.stdenv.hostPlatform.system}.joplin-desktop;
   };
 }
