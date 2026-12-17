@@ -273,7 +273,9 @@
             action.spawn-sh = ["${pkgs.kitty}/bin/kitty -o \"confirm_os_window_close=0\" -T \"yazi\" ${pkgs.yazi}/bin/yazi"];
             hotkey-overlay.title = "Open a File Explorer: yazi";
           };
-
+          "Mod+D" = {
+            action.spawn-sh = ["${pkgs.kitty}/bin/kitty dev"];
+          };
           # Screenshotting
           "PRINT".action.spawn-sh = ["${noctalia} msg screenshot-region"];
           "Mod+PRINT".action.spawn-sh = ["${noctalia} msg screenshot-fullscreen pick"];
