@@ -133,7 +133,6 @@
             # text editors and office
             typora
             kdePackages.ghostwriter
-            onlyoffice-desktopeditors
             libreoffice-stable
 
             # utilities
@@ -155,7 +154,6 @@
         ".config/BraveSoftware"
         ".config/GIMP"
         ".config/Nextcloud"
-        ".config/onlyoffice"
         ".config/remmina"
       ];
       files = [
