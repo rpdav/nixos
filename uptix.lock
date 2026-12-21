@@ -23,11 +23,11 @@
     "metadata": {
       "name": "docker-mailserver/docker-mailserver",
       "selected_version": "latest",
-      "resolved_version": "sha256:b629a98d116e423cd99439e72f12460f70638206ae5406bd621f55690ddc2e6b",
+      "resolved_version": "sha256:38b84af8852c578a9a1cc8a5fbd5f2c9b6caddfac7048d0c2b46b4d2f5b122b7",
       "dep_type": "docker",
       "description": "Docker image docker-mailserver/docker-mailserver:latest from ghcr.io"
     },
-    "lock": "sha256:b629a98d116e423cd99439e72f12460f70638206ae5406bd621f55690ddc2e6b"
+    "lock": "sha256:38b84af8852c578a9a1cc8a5fbd5f2c9b6caddfac7048d0c2b46b4d2f5b122b7"
   },
   "ghcr.io/getalby/hub:latest": {
     "metadata": {
@@ -53,21 +53,21 @@
     "metadata": {
       "name": "immich-app/immich-machine-learning",
       "selected_version": "v3",
-      "resolved_version": "sha256:739405742a79bd7447227c553bb62ed5491aa36acf00bc667af7f9c93b6fae91",
+      "resolved_version": "sha256:a8a8c972335745250e80b45d4bbaa5f011c3d66f17729f4ecb0ce9147d07525d",
       "dep_type": "docker",
       "description": "Docker image immich-app/immich-machine-learning:v3 from ghcr.io"
     },
-    "lock": "sha256:739405742a79bd7447227c553bb62ed5491aa36acf00bc667af7f9c93b6fae91"
+    "lock": "sha256:a8a8c972335745250e80b45d4bbaa5f011c3d66f17729f4ecb0ce9147d07525d"
   },
   "ghcr.io/immich-app/immich-server:v3": {
     "metadata": {
       "name": "immich-app/immich-server",
       "selected_version": "v3",
-      "resolved_version": "sha256:fc880c1bf665b4aab1e74c15e56ab871225989cd546536e6b77e771869af06bd",
+      "resolved_version": "sha256:28d427a66d98fd2812211fb596639eab213d3450472b458601cf8de8d2e81440",
       "dep_type": "docker",
       "description": "Docker image immich-app/immich-server:v3 from ghcr.io"
     },
-    "lock": "sha256:fc880c1bf665b4aab1e74c15e56ab871225989cd546536e6b77e771869af06bd"
+    "lock": "sha256:28d427a66d98fd2812211fb596639eab213d3450472b458601cf8de8d2e81440"
   },
   "ghcr.io/plankanban/planka:2.0.0-rc.3": {
     "metadata": {
@@ -83,31 +83,31 @@
     "metadata": {
       "name": "gitea/gitea",
       "selected_version": "latest",
-      "resolved_version": "sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309",
+      "resolved_version": "sha256:619803f3608fee9d3689e7747343f09ca341230a0c32122740802609b097fa3d",
       "dep_type": "docker",
       "description": "Docker image gitea/gitea:latest from registry-1.docker.io"
     },
-    "lock": "sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309"
+    "lock": "sha256:619803f3608fee9d3689e7747343f09ca341230a0c32122740802609b097fa3d"
   },
   "homeassistant/home-assistant": {
     "metadata": {
       "name": "homeassistant/home-assistant",
       "selected_version": "latest",
-      "resolved_version": "sha256:03c0f60f78b6957be16883a996aca11ba3b8bb9cdde4110e6f926a85cdcb2c6d",
+      "resolved_version": "sha256:fa89e5dd48140095bf5294949a4c8fdf5fd1bcf25bd2ef5b94638a68a140bbae",
       "dep_type": "docker",
       "description": "Docker image homeassistant/home-assistant:latest from registry-1.docker.io"
     },
-    "lock": "sha256:03c0f60f78b6957be16883a996aca11ba3b8bb9cdde4110e6f926a85cdcb2c6d"
+    "lock": "sha256:fa89e5dd48140095bf5294949a4c8fdf5fd1bcf25bd2ef5b94638a68a140bbae"
   },
   "jhonderson/actual-http-api:latest": {
     "metadata": {
       "name": "jhonderson/actual-http-api",
       "selected_version": "latest",
-      "resolved_version": "sha256:3136e31fe51d998d95ca682c2ed3db7826645759de77b00246b8453bb9bd66e4",
+      "resolved_version": "sha256:333e446bcae1b69d67b0f16d3d5d387fe8fb5709612dfa5b6fa8c47073792539",
       "dep_type": "docker",
       "description": "Docker image jhonderson/actual-http-api:latest from registry-1.docker.io"
     },
-    "lock": "sha256:3136e31fe51d998d95ca682c2ed3db7826645759de77b00246b8453bb9bd66e4"
+    "lock": "sha256:333e446bcae1b69d67b0f16d3d5d387fe8fb5709612dfa5b6fa8c47073792539"
   },
   "louislam/uptime-kuma:1": {
     "metadata": {
@@ -123,81 +123,81 @@
     "metadata": {
       "name": "linuxserver/duplicati",
       "selected_version": "latest",
-      "resolved_version": "sha256:4063a173afad8fbc05c0806ceb1e9bbb6d28aeb70c582f284cc3589a7d6921a9",
+      "resolved_version": "sha256:ad0dc81adb25dffd4d48151d0c23dea78ceaa35356c272b681bdd94ac4ec4900",
       "dep_type": "docker",
       "description": "Docker image linuxserver/duplicati:latest from lscr.io"
     },
-    "lock": "sha256:4063a173afad8fbc05c0806ceb1e9bbb6d28aeb70c582f284cc3589a7d6921a9"
+    "lock": "sha256:ad0dc81adb25dffd4d48151d0c23dea78ceaa35356c272b681bdd94ac4ec4900"
   },
   "lscr.io/linuxserver/heimdall": {
     "metadata": {
       "name": "linuxserver/heimdall",
       "selected_version": "latest",
-      "resolved_version": "sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88",
+      "resolved_version": "sha256:172e2b8aee7f439594e63ac324c09bff61cb1aa1a5b0cd769392d89a56f9ab99",
       "dep_type": "docker",
       "description": "Docker image linuxserver/heimdall:latest from lscr.io"
     },
-    "lock": "sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88"
+    "lock": "sha256:172e2b8aee7f439594e63ac324c09bff61cb1aa1a5b0cd769392d89a56f9ab99"
   },
   "lscr.io/linuxserver/jellyfin:latest": {
     "metadata": {
       "name": "linuxserver/jellyfin",
       "selected_version": "latest",
-      "resolved_version": "sha256:649412fe26b130d0c1bb534d815f411f9cbf220f4fb4bb1d70b18d1c2a48f760",
+      "resolved_version": "sha256:56ebae1f05cf14eee21da9321bc7e00f68c3522ac47091adb38b6104182710b9",
       "dep_type": "docker",
       "description": "Docker image linuxserver/jellyfin:latest from lscr.io"
     },
-    "lock": "sha256:649412fe26b130d0c1bb534d815f411f9cbf220f4fb4bb1d70b18d1c2a48f760"
+    "lock": "sha256:56ebae1f05cf14eee21da9321bc7e00f68c3522ac47091adb38b6104182710b9"
   },
   "lscr.io/linuxserver/mariadb": {
     "metadata": {
       "name": "linuxserver/mariadb",
       "selected_version": "latest",
-      "resolved_version": "sha256:08fcb764d2d2dd85d72d6a0d7f6e9dea6587333350f7e9b6234d20de99a4a105",
+      "resolved_version": "sha256:47ccee764b4749c5071013575333f5a24c50b0aba678179b3fd30637cbcce7ee",
       "dep_type": "docker",
       "description": "Docker image linuxserver/mariadb:latest from lscr.io"
     },
-    "lock": "sha256:08fcb764d2d2dd85d72d6a0d7f6e9dea6587333350f7e9b6234d20de99a4a105"
+    "lock": "sha256:47ccee764b4749c5071013575333f5a24c50b0aba678179b3fd30637cbcce7ee"
   },
   "lscr.io/linuxserver/nextcloud": {
     "metadata": {
       "name": "linuxserver/nextcloud",
       "selected_version": "latest",
-      "resolved_version": "sha256:a39aa889a570cef7b3e74ea2da78d7a1925bfb88e0e128c0e264b85bd2053a75",
+      "resolved_version": "sha256:8ec7e42a2682d2695ce93b9857025b7cf1c59a8f6da4ac8f1d7d3651b7382e85",
       "dep_type": "docker",
       "description": "Docker image linuxserver/nextcloud:latest from lscr.io"
     },
-    "lock": "sha256:a39aa889a570cef7b3e74ea2da78d7a1925bfb88e0e128c0e264b85bd2053a75"
+    "lock": "sha256:8ec7e42a2682d2695ce93b9857025b7cf1c59a8f6da4ac8f1d7d3651b7382e85"
   },
   "lscr.io/linuxserver/speedtest-tracker": {
     "metadata": {
       "name": "linuxserver/speedtest-tracker",
       "selected_version": "latest",
-      "resolved_version": "sha256:a62b3c8c14a34be43512085dae5a40b1193bdaa92ed7e73486c22a557802bf7c",
+      "resolved_version": "sha256:60bc15f1b022a47571999bc139d0bf2c842ea98b60f227f274ba3cc6c21adc23",
       "dep_type": "docker",
       "description": "Docker image linuxserver/speedtest-tracker:latest from lscr.io"
     },
-    "lock": "sha256:a62b3c8c14a34be43512085dae5a40b1193bdaa92ed7e73486c22a557802bf7c"
+    "lock": "sha256:60bc15f1b022a47571999bc139d0bf2c842ea98b60f227f274ba3cc6c21adc23"
   },
   "lscr.io/linuxserver/swag:latest": {
     "metadata": {
       "name": "linuxserver/swag",
       "selected_version": "latest",
-      "resolved_version": "sha256:da2dd76d63528ff49cb9a07b3a27fa30ee672a5c35118e8019155354f260a8e2",
+      "resolved_version": "sha256:2fc4fe31c3186f86de4745277dc4b13f3f7da432f1207ec10f8f1df2333c855c",
       "dep_type": "docker",
       "description": "Docker image linuxserver/swag:latest from lscr.io"
     },
-    "lock": "sha256:da2dd76d63528ff49cb9a07b3a27fa30ee672a5c35118e8019155354f260a8e2"
+    "lock": "sha256:2fc4fe31c3186f86de4745277dc4b13f3f7da432f1207ec10f8f1df2333c855c"
   },
   "lscr.io/linuxserver/unifi-network-application": {
     "metadata": {
       "name": "linuxserver/unifi-network-application",
       "selected_version": "latest",
-      "resolved_version": "sha256:a353d997851307c29c86e2b9758c66f53711e18b6c1e8da7a3c2d4f6a1a1ac7d",
+      "resolved_version": "sha256:6894641535ce0f052802fa9090789601148f1854fc9a147d88fd7018960f1fc2",
       "dep_type": "docker",
       "description": "Docker image linuxserver/unifi-network-application:latest from lscr.io"
     },
-    "lock": "sha256:a353d997851307c29c86e2b9758c66f53711e18b6c1e8da7a3c2d4f6a1a1ac7d"
+    "lock": "sha256:6894641535ce0f052802fa9090789601148f1854fc9a147d88fd7018960f1fc2"
   },
   "nold360/borgserver:latest": {
     "metadata": {
@@ -213,11 +213,11 @@
     "metadata": {
       "name": "searxng/searxng",
       "selected_version": "latest",
-      "resolved_version": "sha256:2c7656ab9a5f6d50783c9345174d126c070de859ac784045b603b90db7effcd0",
+      "resolved_version": "sha256:2b47da01dfc34514f5ccd2f1e20e0577393ab357647e1aeeef3154b8b34275e7",
       "dep_type": "docker",
       "description": "Docker image searxng/searxng:latest from registry-1.docker.io"
     },
-    "lock": "sha256:2c7656ab9a5f6d50783c9345174d126c070de859ac784045b603b90db7effcd0"
+    "lock": "sha256:2b47da01dfc34514f5ccd2f1e20e0577393ab357647e1aeeef3154b8b34275e7"
   },
   "valkey/valkey:8-alpine": {
     "metadata": {
@@ -233,20 +233,20 @@
     "metadata": {
       "name": "vaultwarden/server",
       "selected_version": "latest",
-      "resolved_version": "sha256:4fe17f415f90087377d37c755e0ea3cf189dcc6794e49cdd2a9adbb4937d9e1f",
+      "resolved_version": "sha256:56a42f2a8c00a9cdc4ba9e4bcbbe752799d2fa602544b380aa487ca1013ff950",
       "dep_type": "docker",
       "description": "Docker image vaultwarden/server:latest from registry-1.docker.io"
     },
-    "lock": "sha256:4fe17f415f90087377d37c755e0ea3cf189dcc6794e49cdd2a9adbb4937d9e1f"
+    "lock": "sha256:56a42f2a8c00a9cdc4ba9e4bcbbe752799d2fa602544b380aa487ca1013ff950"
   },
   "zwavejs/zwavejs2mqtt": {
     "metadata": {
       "name": "zwavejs/zwavejs2mqtt",
       "selected_version": "latest",
-      "resolved_version": "sha256:849650d4f7fd532057158d6f07670c4b6176a4775d1af8da66a25f6c949ad99f",
+      "resolved_version": "sha256:987eadf810c4f3c927f2df03f6a1e45683b7e0407284471a9b5909f1dd738eca",
       "dep_type": "docker",
       "description": "Docker image zwavejs/zwavejs2mqtt:latest from registry-1.docker.io"
     },
-    "lock": "sha256:849650d4f7fd532057158d6f07670c4b6176a4775d1af8da66a25f6c949ad99f"
+    "lock": "sha256:987eadf810c4f3c927f2df03f6a1e45683b7e0407284471a9b5909f1dd738eca"
   }
 }
