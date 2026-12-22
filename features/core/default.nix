@@ -125,7 +125,6 @@
 
             # media
             vlc
-            bibletime
 
             # photos
             gimp
