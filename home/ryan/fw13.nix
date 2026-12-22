@@ -121,7 +121,7 @@
     programs.ssh.settings."nas retropi vps" = {
       ControlMaster = "auto";
       ControlPath = "~/.ssh/cm-%C";
-      ControlPersist = "30m";
+      ControlPersist = "60m";
     };
 
     # fw13-specific programs

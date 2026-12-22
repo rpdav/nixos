@@ -82,5 +82,4 @@ Bringing up a new host or user is as simple as:
 * [Vim Joyer](https://github.com/vimjoyer/) - Tons of videos on setting up a NixOS system, like impermanence, secrets, stylix, gaming...the list goes on!
 * [TheMaxMur's config](https://github.com/TheMaxMur/NixOS-Configuration) - Great documentation and contains a lot of features I borrowed from, like disko and lanzaboote.
 * [NixOS: Everything Everywhere All At Once](https://www.youtube.com/watch?v=CwfKlX3rA6E) - This convinced me to jump down the NixOS rabbit hole in the first place.
-* [DHH's Omarchy](https://github.com/basecamp/omarchy) - A beautiful, batteries-included hyprland config based on Arch. I borrowed some of his themes, keybinds, and apps for hyprland.
 

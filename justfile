@@ -64,6 +64,10 @@ compose output='docker-compose.nix':
 #
 ############################################################################
 
+[no-cd]
+build system:
+    nix build .#nixosConfigurations.{{ system }}.config.system.build.toplevel --log-format internal-json |& nom --json
+
 shell program:
     nix shell nixpkgs#{{ program }}
 

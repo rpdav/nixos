@@ -111,7 +111,7 @@ jobs:
         run: |
           nix run nixpkgs#attic-client -- watch-store nixos-cache &
           echo "watcher_pid=$!" >> "$GITHUB_ENV"
-          nix build --keep-going --no-link --print-build-logs \
+          nix build --no-link --print-build-logs \
             ".#nixosConfigurations.${HOST}.config.system.build.toplevel"
 
       - name: Stop cache watcher
