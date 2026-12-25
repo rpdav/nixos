@@ -10,6 +10,8 @@
     ...
   }: let
     selfpkgs = self.packages."${pkgs.stdenv.hostPlatform.system}";
+    nas-boot = pkgs.writeShellScriptBin "nas-boot" "ssh -o RequestTTY=force -p 2224 root@nas \"systemctl default\"";
+    nas-wake = pkgs.writeShellScriptBin "nas-wake" "${pkgs.wakeonlan}/bin/wakeonlan 34:5a:60:02:88:bb";
   in {
     imports = [
       inputs.nixos-cli.nixosModules.nixos-cli
@@ -35,43 +37,40 @@
       };
     };
 
-    environment.systemPackages =
-      [
-        # diffing tool
-        pkgs.nvd
+    environment.systemPackages = [
+      # nix file conversion tools
+      selfpkgs.json2nix
+      selfpkgs.nix2json
+      selfpkgs.nix2toml
+      selfpkgs.nix2yaml
+      selfpkgs.toml2nix
+      selfpkgs.yaml2nix
 
-        # nix file conversion tools
-        selfpkgs.json2nix
-        selfpkgs.nix2json
-        selfpkgs.nix2toml
-        selfpkgs.nix2yaml
-        selfpkgs.toml2nix
-        selfpkgs.yaml2nix
+      # convenience script for nix-search-tv
+      selfpkgs.nix-search-tv
 
-        # convenience script for nix-search-tv
-        selfpkgs.nix-search-tv
+      # wake and boot commands for nas host
+      nas-boot
+      nas-wake
 
-        # misc
-        selfpkgs.fs-diff
-        pkgs.jq
-        pkgs.yq
+      # docker scripts and apps
+      selfpkgs.dup
+      selfpkgs.ddown
+      selfpkgs.dcup
+      selfpkgs.dcdown
+      selfpkgs.dtail
+      selfpkgs.dexec
+      selfpkgs.dclist
+      selfpkgs.dcupall
+      selfpkgs.dcdownall
+      pkgs.lazydocker
 
-        # docker scripts
-        selfpkgs.dup
-        selfpkgs.ddown
-        selfpkgs.dcup
-        selfpkgs.dcdown
-        selfpkgs.dtail
-        selfpkgs.dexec
-        selfpkgs.dclist
-        selfpkgs.dcupall
-        selfpkgs.dcdownall
-      ]
-      ++ (with pkgs; [
-        # docker container management tools
-        oxker
-        lazydocker
-      ]);
+      # misc
+      selfpkgs.fs-diff
+      pkgs.nvd
+      pkgs.jq
+      pkgs.yq
+    ];
 
     home-manager.users.ryan.programs.lazydocker = {
       enable = true;

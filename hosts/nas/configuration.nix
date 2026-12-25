@@ -165,6 +165,7 @@
     networking = {
       hostId = "7e3de5fa"; # needed for zfs
       hostName = "nas";
+      interfaces.enp42s0.wakeOnLan.enable = true;
     };
 
     # Boot

@@ -27,7 +27,6 @@
         ff = "${fzf}/bin/fzf --preview '${bat}/bin/bat --style=numbers --color=always {}'";
         sudo = "sudo "; #allows aliases with sudo
         cat = "${bat}/bin/bat --paging=never";
-        nas-boot = "ssh -o RequestTTY=force -p 2224 root@nas \"systemctl default\"";
         # git
         gs = "${git}/bin/git status";
         gc = "${git}/bin/git commit -am";
