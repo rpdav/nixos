@@ -1584,11 +1584,11 @@
         "utils": "utils_2"
       },
       "locked": {
-        "lastModified": 1792312429,
-        "narHash": "sha256-XREchqAOYZaIDIpHLUMU1O9gx1ADjXJQ5L3sXCNi+ug=",
+        "lastModified": 1798597695,
+        "narHash": "sha256-WcvADHBiuiiCOVaXZf3a74ESPzi6NUmAf87O7oyg+R4=",
         "owner": "luizribeiro",
         "repo": "uptix",
-        "rev": "61dd72b65fe35ea959b2ee2677c350af347984d6",
+        "rev": "a918604dfdf1c602c07f9af436226c7a02c56bbb",
         "type": "github"
       },
       "original": {
