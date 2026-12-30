@@ -5,6 +5,7 @@
   flake.nixosModules.core = {
     config,
     lib,
+    pkgs-stable,
     ...
   }: let
   in {
@@ -20,6 +21,12 @@
     systemd.tmpfiles.rules = lib.mkIf config.virtualisation.libvirtd.enable [
       "r /var/lib/libvirt/secrets/secrets-encryption-key"
     ];
+
+    # Python3-marshmallow dependency failure on unstable
+    # Related to version bump in flit-4
+    # https://github.com/NixOS/nixpkgs/issues/607761
+    # Opened 26-Dec-26
+    services.esphome.package = pkgs-stable.esphome-device-builder;
   };
   flake.homeModules.core = {pkgs, ...}: {
     # 25-Nov-26: unstable joplin-desktop can't copy/paste; joplin doesn't support electron 44
